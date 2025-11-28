@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f4f6fb;
+        }
+
+        .dashboard { min-height: 100vh; display: flex; }
+
+        .sidebar {
+            width: 220px; background: #1f2937; color: #fff; padding: 20px;
+        }
+
+        .brand { font-size: 20px; font-weight: bold; margin-bottom: 25px; text-align: center; }
+
+        .nav a {
+            display: block; padding: 10px 8px; margin-bottom: 6px;
+            border-radius: 4px; text-decoration: none; color: #e5e7eb; font-size: 14px;
+        }
+
+        .nav a.active, .nav a:hover { background: #374151; }
+
+        .main { flex: 1; padding: 20px; }
+
+        .top-bar { display: flex; justify-content: space-between; margin-bottom: 20px; }
+        .top-bar h1 { font-size: 22px; }
+
+        .cards { display: flex; flex-wrap: wrap; gap: 15px; }
+        .card {
+            background: #fff; padding: 15px; border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            flex: 1 1 250px; min-height: 140px;
+        }
+
+        .card h2 { font-size: 16px; margin-bottom: 10px; border-bottom: 1px solid #ddd; padding-bottom: 5px; }
+        .card ul { list-style: none; margin-top: 8px; font-size: 14px; }
+        .card ul li { padding: 4px 0; }
+
+        @media (max-width: 768px) {
+            .dashboard { flex-direction: column; }
+            .sidebar { width: 100%; display: flex; overflow-x: auto; }
+            .nav { display: flex; gap: 10px; }
+            .nav a { white-space: nowrap; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="dashboard">
+    <aside class="sidebar">
+        <div class="brand">Student Portal</div>
+
+        <nav class="nav">
+            <a href="#" class="active">Dashboard</a>
+            <a href="#">My Courses</a>
+            <a href="#">Marks</a>
+            <a href="#">Notifications</a>
+            <a href="#">Profile</a>
+            <a href="#">Settings</a>
+        </nav>
+    </aside>
+
+    <main class="main">
+        <div class="top-bar">
+            <h1>Dashboard</h1>
+            <div class="user-info">
+                Welcome, <strong>Student Name</strong><br>Reg No: 123456
+            </div>
+        </div>
+
+        <section class="cards">
+            <div class="card">
+                <h2>Current Courses</h2>
+                <ul>
+                    <li>Web Technologies</li>
+                    <li>DBMS</li>
+                    <li>Computer Networks</li>
+                    <li>Machine Learning</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>Recent Marks</h2>
+                <ul>
+                    <li>WT – 22 / 25</li>
+                    <li>DBMS – 24 / 25</li>
+                    <li>CN – 18 / 20</li>
+                    <li>ML – 19 / 20</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>Notifications</h2>
+                <ul>
+                    <li>Lab internal on Friday</li>
+                    <li>Submit mini-project by 5th Dec</li>
+                    <li>Seminar schedule updated</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>Recent Activities</h2>
+                <ul>
+                    <li>Logged in</li>
+                    <li>Viewed assignment</li>
+                    <li>Uploaded lab file</li>
+                    <li>Checked marks</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+</div>
+
+</body>
+</html>
